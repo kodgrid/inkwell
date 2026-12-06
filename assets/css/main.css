@@ -140,7 +140,7 @@ em,.em{font-style:italic}
 @media (max-width:640px){
   .nav,.head .cta{display:none}
   .menu{display:block}
-  .nav.open{display:flex;position:absolute;top:78px;left:0;right:0;background:var(--paper);flex-direction:column;gap:0;padding:10px var(--gut) 18px;border-bottom:1px solid var(--rule)}
+  .nav.open{display:flex;position:absolute;top:78px;left:0;right:0;z-index:45;background:var(--paper);flex-direction:column;gap:0;align-items:flex-start;padding:10px var(--gut) 18px;border-bottom:1px solid var(--rule);box-shadow:0 18px 30px -22px rgba(0,0,0,.3)}
   .nav.open a{padding:12px 0;border-bottom:1px solid var(--rule)}
   .card--a,.card--b,.card--c,.card--d,.card--e,.card--f,.card--wide,.card--narrow{grid-column:span 12}
   .tiers,.steps,.form{grid-template-columns:1fr}

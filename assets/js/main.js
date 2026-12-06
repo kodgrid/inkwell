@@ -1,10 +1,17 @@
 (function(){
   document.querySelectorAll('[data-year]').forEach(function(el){el.textContent=new Date().getFullYear();});
   var menu=document.querySelector('.menu'), nav=document.querySelector('.nav');
-  if(menu&&nav){menu.addEventListener('click',function(){
-    var open=nav.classList.toggle('open');
-    menu.setAttribute('aria-expanded',open?'true':'false');
-  });}
+  if(menu&&nav){
+    var setNav=function(open){
+      nav.classList.toggle('open',open);
+      menu.setAttribute('aria-expanded',open?'true':'false');
+      document.body.style.overflow=open?'hidden':'';
+    };
+    menu.addEventListener('click',function(){setNav(!nav.classList.contains('open'));});
+    nav.addEventListener('click',function(e){if(e.target.closest('a'))setNav(false);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')setNav(false);});
+    window.addEventListener('resize',function(){if(window.innerWidth>760)setNav(false);});
+  }
   var items=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){
