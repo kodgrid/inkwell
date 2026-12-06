@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img">
+<rect width="800" height="800" fill="#f4ece0"/>
+<defs>
+  <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.028" numOctaves="3" seed="2" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter></defs>
+<g filter="url(#rough)" fill="none" stroke="#191512" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+
+<path d="M400 300 q110 0 150 110 q40 120 -30 190 q-60 60 -120 60 q-60 0 -120 -60 q-70 -70 -30 -190 q40 -110 150 -110 Z" fill="#f4ece0"/>
+<circle cx="340" cy="390" r="52" fill="#f4ece0"/>
+<circle cx="460" cy="390" r="52" fill="#f4ece0"/>
+<circle cx="340" cy="390" r="20" fill="#191512"/>
+<circle cx="460" cy="390" r="20" fill="#191512"/>
+<path d="M400 440 l-26 34 l52 0 Z" fill="#d8a13a" stroke="#191512"/>
+<path d="M300 330 q40 -40 90 -30" stroke-width="2.5"/>
+<path d="M500 330 q-40 -40 -90 -30" stroke-width="2.5"/>
+<path d="M300 480 q30 40 40 90" stroke-width="2.5"/>
+<path d="M500 480 q-30 40 -40 90" stroke-width="2.5"/>
+<path d="M340 590 q-8 20 4 34 M460 590 q8 20 -4 34" stroke-width="2.5"/>
+<path d="M60 640 q180 -40 340 -20 t340 -10" stroke-width="6"/>
+<path d="M120 640 q-20 -40 -60 -50" stroke-width="3"/>
+<path d="M160 632 q-10 -46 -44 -66" stroke-width="3"/>
+<path d="M600 620 q30 -50 70 -60" stroke-width="3"/>
+<path d="M660 610 q20 -40 60 -44" stroke-width="3"/>
+<circle cx="150" cy="180" r="40" fill="#d8a13a" stroke="#191512" stroke-width="2.5"/>
+<path d="M560 200 q16 -12 32 0" stroke-width="2.5"/>
+<path d="M620 250 q14 -10 28 0" stroke-width="2.5"/>
+
+</g>
+</svg>

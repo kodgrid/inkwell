@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commissions — Inkwell</title>
+<meta name="description" content="Rates, process and availability for illustration commissions: single pieces, picture books and campaign ranges.">
+<meta property="og:title" content="Commissions — Inkwell">
+<meta property="og:description" content="Rates, process and availability for illustration commissions: single pieces, picture books and campaign ranges.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f4ece0">
+<link rel="preload" href="assets/fonts/Fraunces-300-700-normal-3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head">
+  <div class="wrap head__in">
+    <a class="brand" href="index.html"><b>Inkwell</b><span>June Okafor</span></a>
+    <nav class="nav" id="primary-nav" aria-label="Primary"><a href="collection.html">Collection</a><a href="commissions.html" aria-current="page">Commissions</a><a href="about.html">About</a></nav>
+    <a class="cta" href="commissions.html">Commission work</a>
+    <button class="menu" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+  </div>
+</header>
+<main id="main">
+<section class="sec" style="padding-bottom:0">
+  <div class="wrap">
+    <p class="kicker">Commissions</p>
+    <h1 style="margin:.3em 0 .35em">Tell me the story<br><span class="em" style="color:var(--rust)">and the deadline.</span></h1>
+    <p style="max-width:58ch;color:var(--ink-soft);font-size:1.08rem">I take on three or four projects at a time so that each one gets a proper pencil pass. Rates below are a starting point, not a fence.</p>
+    <div class="tiers">
+      <div class="tier">
+        <h3>Single illustration</h3>
+        <p class="price">&pound;850</p>
+        <p>One drawing, one revision round, delivered as print-ready files and a transparent PNG.</p>
+        <ul><li>Editorial or cover use</li><li>10 working days</li><li>Two colour options</li></ul>
+      </div>
+      <div class="tier">
+        <h3>Picture book</h3>
+        <p class="price">&pound;4,500</p>
+        <p>A full 32-page book: character studies, storyboard, roughs and final art.</p>
+        <ul><li>32 pages, full colour</li><li>10&ndash;14 weeks</li><li>Three revision rounds</li></ul>
+      </div>
+      <div class="tier">
+        <h3>Campaign or range</h3>
+        <p class="price">From &pound;7,000</p>
+        <p>A set of drawings that have to live together: packaging, posters, a small world.</p>
+        <ul><li>6&ndash;12 pieces</li><li>Usage negotiated</li><li>Art direction included</li></ul>
+      </div>
+    </div>
+    <h3 style="margin:2.2em 0 .2em">How it goes</h3>
+    <ol class="steps">
+      <li><b>The brief.</b> You tell me the story, the audience and the deadline. I ask the awkward questions early.</li>
+      <li><b>The pencil pass.</b> Character studies and thumbnails. Cheap to change, which is the point.</li>
+      <li><b>The colour pass.</b> Roughs in the real palette, so nothing is a surprise at the end.</li>
+      <li><b>Final art.</b> Scanned, cleaned, delivered with layered files and a usage note.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap" style="max-width:900px">
+    <h2 style="margin-bottom:.2em">Commission enquiry</h2>
+    <p style="color:var(--ink-soft)">Four fields and a sentence about the project. I answer within two working days, even when the answer is no.</p>
+    <form class="form" data-validate novalidate>
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required data-msg="A name helps me reply properly." autocomplete="name">
+        <span class="err" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required data-msg="I need somewhere to send the answer." autocomplete="email">
+        <span class="err" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="type">What is it for</label>
+        <select id="type" name="type" required data-msg="Pick the closest one.">
+          <option value="">Choose one</option>
+          <option>Picture book</option>
+          <option>Editorial</option>
+          <option>Packaging</option>
+          <option>Something else</option>
+        </select>
+        <span class="err" aria-live="polite"></span>
+      </div>
+      <div class="field">
+        <label for="when">When do you need it</label>
+        <input id="when" name="when" type="text" placeholder="March, or a real date" required data-msg="A rough date is enough.">
+        <span class="err" aria-live="polite"></span>
+      </div>
+      <div class="field field--full">
+        <label for="brief">The project, in a sentence or two</label>
+        <textarea id="brief" name="brief" minlength="20" required data-msg="Tell me a little about it." placeholder="A picture book about a girl who keeps a lighthouse..."></textarea>
+        <span class="err" aria-live="polite"></span>
+      </div>
+      <div class="form__foot">
+        <button class="btn btn--fill" type="submit">Send enquiry</button>
+        <span class="form__note">No mailing list, no follow-up sequence. Just an answer.</span>
+      </div>
+      <p class="sent" hidden tabindex="-1" role="status" style="grid-column:1/-1">Thank you &mdash; that arrived. I will reply within two working days from hello@juneokafor.studio.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>&copy; <span data-year>2026</span> June Okafor &middot; Bristol, UK</span>
+    <span><a href="mailto:hello@juneokafor.studio">hello@juneokafor.studio</a> &middot; <a href="commissions.html">Commissions</a> &middot; <a href="collection.html">Collection</a></span>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
